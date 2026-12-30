@@ -1,0 +1,59 @@
+{
+	"id": "europe",
+	"name": "Europe Map",
+	"title": "Europe Map",
+	"description": "Interactive, clickable map of 46 European countries. Colors, links and tooltips per country, with a visual editor, Gutenberg block and shortcode.",
+	"areaNoun": "country",
+	"areaNounPlural": "countries",
+	"minEngine": "1.2.6",
+	"product": "europe-map",
+	"prefix": "wpmp-europe-map",
+	"channels": [
+		"site",
+		"premium",
+		"wporg"
+	],
+	"slugs": {
+		"site": "interactive-europe-map",
+		"premium": "europe-map",
+		"wporg": "interactive-map-of-europe"
+	},
+	"names": {
+		"site": "Interactive Europe Map",
+		"premium": "Europe Map Premium",
+		"wporg": "Interactive Map of Europe"
+	},
+	"demoUrl": "https://www.wpmapplugins.com/interactive-map-of-europe-wordpress-plugin.html",
+	"premiumUrl": "https://www.wpmapplugins.com/interactive-map-of-europe-wordpress-plugin.html",
+	"creditUrl": "https://www.wpmapplugins.com/interactive-map-of-europe-wordpress-plugin.html",
+	"tags": [
+		"map",
+		"europe map",
+		"european countries",
+		"interactive map",
+		"clickable map"
+	],
+	"changelog": [
+		{
+			"version": "3.1.3",
+			"all": [
+				"Shared engine 1.2.6 refresh and final map artwork; generated leader lines disabled."
+			]
+		},
+		{
+			"version": "3.1.3",
+			"all": [
+				"First release: an interactive map of 46 European countries, with callout boxes for the small countries, built on the shared WP Map Plugins engine (the same editor, drafts, block, shortcode, JSON and CSV import/export and mobile support as the other maps). Country codes are shown on the map at the sizes of the original artwork (larger countries, larger codes); a custom label size (premium) scales them all in proportion."
+			]
+		}
+	],
+	"defaults": {
+		"fill": "#E0F3FF",
+		"hover": "#8FBEE8",
+		"border": "#6B8B9E",
+		"label": "#335577",
+		"labelHover": "#113E6B",
+		"lakes": "#66CCFF",
+		"inactive": "#EEEEEE"
+	}
+}
